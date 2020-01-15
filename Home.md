@@ -3,7 +3,7 @@
 ## Kaj je BigBoom?
 BigBoom je spletna trgovina, ki ponuja več vrst računalnikov Apple MacBook po različnih cenah.
 
-# Kako deluje BigBoom?
+## Kako deluje BigBoom?
 Je spletna stran z računalniki, preko katere si naročiš računalnik. 
 
 ## Kaj nudi računalnik Macbook Pro?
@@ -16,7 +16,7 @@ Novi MacBook Pro odlikuje osupljiv 16-palčni zaslon  - največji zaslon doslej 
 -MacBook Pro
 
 
-# Način plačila
+## Način plačila
 -Možnost plačila po prevzetju
 -Možnost plačila preko bančne kartice
 -Plačilo preko PayPal
